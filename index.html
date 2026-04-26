@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>💰 Expense Tracker</h1>
+
+  <!-- SIMPLE LOGIN -->
+  <div class="card">
+    <h3>Login</h3>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button class="btn login" onclick="login()">Login</button>
+  </div>
+
+  <!-- BUDGET -->
+  <div class="card">
+    <h3>Set Budget</h3>
+    <input type="number" id="budget" placeholder="Enter budget">
+    <button class="btn" onclick="saveBudget()">Save Budget</button>
+    <p id="budgetDisplay"></p>
+  </div>
+
+  <!-- EXPENSE -->
+  <div class="card">
+    <h3>Add Expense</h3>
+    <input type="text" id="desc" placeholder="Description">
+    <input type="number" id="amount" placeholder="Amount">
+
+    <select id="category">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Shopping</option>
+      <option>Other</option>
+    </select>
+
+    <button class="btn" onclick="addExpense()">Add Expense</button>
+  </div>
+
+  <!-- TOTAL -->
+  <div class="total-card">
+    <h2 id="total">₹0</h2>
+    <p>Total Expense</p>
+  </div>
+
+  <!-- MONTHLY -->
+  <div class="card">
+    <h3>📅 Monthly Expense</h3>
+    <p id="monthlyTotal">₹0</p>
+  </div>
+
+  <!-- CHART -->
+  <div class="card">
+    <h3>📊 Expense Chart</h3>
+    <canvas id="pieChart"></canvas>
+  </div>
+
+  <!-- LIST -->
+  <div class="card">
+    <h3>Expenses</h3>
+    <ul id="list"></ul>
+  </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
